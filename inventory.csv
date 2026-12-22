@@ -1,0 +1,7 @@
+marketplace,currency,sku,field,before,after,status
+US,USD,BLUE-01,price,24.90,19.90,changed
+US,USD,BLUE-01,quantity,8,0,changed
+US,USD,BLUE-01,promotion,off,on,changed
+US,USD,NEW-03,presence,no,yes,only_after
+US,USD,OLD-04,presence,yes,no,only_before
+US,USD,RED-02,quantity,2,,unknown
