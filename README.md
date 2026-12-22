@@ -1,3 +1,7 @@
+![Verla Lab — Python data tools](verla.svg)
+
+[Search all tools](https://verla-lab.github.io/open-web-data-scrapers/#tools) · [Try sample reports](https://verla-lab.github.io/open-web-data-scrapers/#samples) · [Download inventory CSV](inventory.csv)
+
 # Open Web Data Scrapers · Python project directory
 
 Find a Python tool by the task you want to complete. Each link opens the project with its own setup instructions. Most examples work from saved files. The Hacker News exporter also supports a live public API.
