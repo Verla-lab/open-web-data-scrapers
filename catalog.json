@@ -1,29 +1,179 @@
 {
-  "updated": "2026-11-13",
+  "updated": "2026-12-22",
   "projects": [
+    {
+      "slug": "amazon-seller-sku-diff",
+      "category": "ecommerce",
+      "data": [
+        "sku",
+        "field",
+        "before",
+        "after",
+        "status"
+      ],
+      "login_required": false,
+      "output": [
+        "csv"
+      ],
+      "status": "published",
+      "input": "csv exports",
+      "url": "https://github.com/Verla-lab/amazon-seller-sku-diff"
+    },
     {
       "slug": "amazon-product-data-python",
       "category": "ecommerce",
-      "data": ["title", "price", "rating", "product_url"],
+      "data": [
+        "title",
+        "price",
+        "rating",
+        "product_url"
+      ],
       "login_required": false,
-      "output": ["json", "csv"],
-      "status": "planned"
+      "output": [
+        "json",
+        "csv"
+      ],
+      "status": "published",
+      "input": "sample",
+      "url": "https://github.com/Verla-lab/amazon-product-data-python"
+    },
+    {
+      "slug": "ebay-listing-data-python",
+      "category": "ecommerce",
+      "data": [
+        "item_id",
+        "title",
+        "price",
+        "condition",
+        "shipping"
+      ],
+      "login_required": false,
+      "output": [
+        "json",
+        "csv"
+      ],
+      "status": "published",
+      "input": "sample",
+      "url": "https://github.com/Verla-lab/ebay-listing-data-python"
+    },
+    {
+      "slug": "google-search-rank-tracker-python",
+      "category": "search",
+      "data": [
+        "keyword",
+        "previous_rank",
+        "current_rank",
+        "change",
+        "status"
+      ],
+      "login_required": false,
+      "output": [
+        "json",
+        "csv"
+      ],
+      "status": "published",
+      "input": "saved snapshots",
+      "url": "https://github.com/Verla-lab/google-search-rank-tracker-python"
+    },
+    {
+      "slug": "yelp-business-listings-python",
+      "category": "local",
+      "data": [
+        "name",
+        "categories",
+        "rating",
+        "review_count",
+        "url"
+      ],
+      "login_required": false,
+      "output": [
+        "json",
+        "csv"
+      ],
+      "status": "published",
+      "input": "saved HTML",
+      "url": "https://github.com/Verla-lab/yelp-business-listings-python"
+    },
+    {
+      "slug": "hacker-news-scraper-python",
+      "category": "publishing-community",
+      "data": [
+        "id",
+        "title",
+        "url",
+        "score",
+        "published_at"
+      ],
+      "login_required": false,
+      "output": [
+        "csv"
+      ],
+      "status": "published",
+      "input": "sample or official API",
+      "url": "https://github.com/Verla-lab/hacker-news-scraper-python"
+    },
+    {
+      "slug": "reddit-thread-links-csv",
+      "category": "publishing-community",
+      "data": [
+        "label",
+        "url"
+      ],
+      "login_required": false,
+      "output": [
+        "csv"
+      ],
+      "status": "published",
+      "input": "saved HTML",
+      "url": "https://github.com/Verla-lab/reddit-thread-links-csv"
+    },
+    {
+      "slug": "imdb-top250-csv-python",
+      "category": "media",
+      "data": [
+        "rank",
+        "title",
+        "year",
+        "rating"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "saved chart",
+      "url": "https://github.com/Verla-lab/imdb-top250-csv-python"
     },
     {
       "slug": "transfermarkt-market-values-python",
       "category": "sports",
-      "data": ["player", "club", "position", "market_value"],
+      "data": [
+        "player",
+        "club",
+        "position",
+        "market_value"
+      ],
       "login_required": false,
-      "output": ["json", "csv"],
-      "status": "planned"
+      "output": [
+        "json",
+        "csv"
+      ],
+      "status": "published",
+      "input": "sample",
+      "url": "https://github.com/Verla-lab/transfermarkt-market-values-python"
     },
     {
-      "slug": "hacker-news-data-python",
-      "category": "publishing-community",
-      "data": ["title", "score", "author", "comments"],
+      "slug": "captcha-solver-integration-qa-harness",
+      "category": "testing",
+      "data": [
+        "simulated_response"
+      ],
       "login_required": false,
-      "output": ["json", "csv"],
-      "status": "planned"
+      "output": [],
+      "status": "published",
+      "input": "offline tests",
+      "url": "https://github.com/Verla-lab/captcha-solver-integration-qa-harness"
     }
   ]
 }
