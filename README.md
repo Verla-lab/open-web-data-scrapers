@@ -1,18 +1,59 @@
-# Open Web Data Scrapers
+# Open Web Data Scrapers · Python project directory
 
-A curated directory of open-source Python scrapers for public web data. One target per repository, runnable locally, with structured JSON/CSV output.
+Find a Python tool by the task you want to complete. Each link opens the project with its own setup instructions. Most examples work from saved files. The Hacker News exporter also supports a live public API.
 
-> The catalog starts small on purpose. Projects are added only after their data scope, implementation, fixtures, and responsible-use notes are verified.
+[Commerce](#commerce) · [Search and local listings](#search-and-local-listings) · [News and communities](#news-and-communities) · [Media and sports](#media-and-sports) · [Testing](#testing)
 
-## Scraper catalog
+## Start with a sample
 
-| Project | Public data | Method | Login | Output | Status |
-|---|---|---|---|---|---|
-| Amazon product data | Search results, titles, prices, ratings, product URLs | Browser | No | JSON/CSV | Planned |
-| Transfermarkt market values | Players, clubs, positions, public market values | Browser | No | JSON/CSV | Planned |
-| Hacker News data | Stories, scores, authors, comments | HTTP | No | JSON/CSV | Planned |
-| Google Play app data | App metadata, ratings, categories, update dates | HTTP | No | JSON/CSV | Researching |
-| Public article metadata | Titles, authors, dates, tags, canonical URLs | HTTP | No | JSON/CSV | Researching |
+Compare two inventory files in Python 3.9 or later. The example uses the standard library and fictional seller data.
+
+```sh
+git clone https://github.com/Verla-lab/amazon-seller-sku-diff.git
+cd amazon-seller-sku-diff
+python3 src/compare.py examples/before.csv examples/after.csv > report.csv
+```
+
+Open `report.csv` and look for `BLUE-01`. Its price drops from $24.90 to $19.90 and its quantity drops from 8 to 0. [Check the expected report](https://github.com/Verla-lab/amazon-seller-sku-diff/blob/main/examples/report.csv).
+
+## Commerce
+
+| Project | Input | Result |
+| --- | --- | --- |
+| [Amazon inventory comparison](https://github.com/Verla-lab/amazon-seller-sku-diff#readme) | Two seller CSV exports | Price, stock and promotion changes by SKU |
+| [Amazon product search](https://github.com/Verla-lab/amazon-product-data-python#readme) | Sample search results | Titles, prices, ratings and product links |
+| [eBay listings](https://github.com/Verla-lab/ebay-listing-data-python#readme) | Sample listings | Asking prices, condition and shipping details |
+
+## Search and local listings
+
+| Project | Input | Result |
+| --- | --- | --- |
+| [Google search rank tracker](https://github.com/Verla-lab/google-search-rank-tracker-python#readme) | Two saved result sets | Ranking changes by keyword · [Sample CSV](https://github.com/Verla-lab/google-search-rank-tracker-python/blob/main/sample-output/rankings.csv) |
+| [Yelp business listings](https://github.com/Verla-lab/yelp-business-listings-python#readme) | Saved search page | Business names, categories, ratings and review counts |
+
+## News and communities
+
+| Project | Input | Result |
+| --- | --- | --- |
+| [Hacker News top stories](https://github.com/Verla-lab/hacker-news-scraper-python#readme) | Sample data or official API | Headlines, links, scores and UTC timestamps |
+| [Reddit discussion links](https://github.com/Verla-lab/reddit-thread-links-csv#readme) | Saved community page | A reading list with duplicate threads removed |
+
+## Media and sports
+
+| Project | Input | Result |
+| --- | --- | --- |
+| [IMDb Top 250](https://github.com/Verla-lab/imdb-top250-csv-python#readme) | Saved chart | Film titles, ranks and available ratings |
+| [Transfermarkt market values](https://github.com/Verla-lab/transfermarkt-market-values-python#readme) | Fictional player table | Players, clubs, positions and displayed values |
+
+## Testing
+
+[Offline integration QA](https://github.com/Verla-lab/captcha-solver-integration-qa-harness#readme) tests how an integration handles simulated responses without contacting live websites.
+
+## Using and maintaining this directory
+
+- [Machine-readable index](catalog.json) · [Contribution guidelines](CONTRIBUTING.md) · [Verla Lab](https://github.com/Verla-lab)
+- A listing means the repository and instructions are public. A sample that works offline does not establish live access or official platform support.
+- When reporting an issue, include your Python version, a minimal synthetic input and the result you expected. Remove credentials and personal data.
 
 ## Repository standard
 
@@ -29,7 +70,7 @@ Every published scraper should include:
 
 ## Access-state model
 
-Scrapers report access states instead of hiding failures:
+Example of an access state for projects that support structured errors:
 
 ```json
 {
