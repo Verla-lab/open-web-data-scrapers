@@ -24,6 +24,7 @@ Open `report.csv` and look for `BLUE-01`. Its price drops from $24.90 to $19.90 
 
 | Project | Input | Result |
 | --- | --- | --- |
+| [Walmart store stock](https://github.com/Verla-lab/walmart-store-stock-check#readme) | Shopping list + store inventory CSVs | Check which stores can fill the basket and distinguish shortages from missing quantities · [Sample CSV](store-stock.csv) |
 | [Amazon inventory comparison](https://github.com/Verla-lab/amazon-seller-sku-diff#readme) | Two seller CSV exports | Price, stock and promotion changes by SKU |
 | [Amazon product search](https://github.com/Verla-lab/amazon-product-data-python#readme) | Sample search results | Titles, prices, ratings and product links |
 | [eBay listings](https://github.com/Verla-lab/ebay-listing-data-python#readme) | Sample listings | Asking prices, condition and shipping details |

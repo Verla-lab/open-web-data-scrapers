@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "projects": [
+    {
+      "slug": "walmart-store-stock-check",
+      "category": "ecommerce",
+      "data": [
+        "snapshot",
+        "store",
+        "status",
+        "out_of_stock",
+        "insufficient",
+        "unknown"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "basket and store snapshot CSVs",
+      "url": "https://github.com/Verla-lab/walmart-store-stock-check"
+    },
     {
       "slug": "amazon-seller-sku-diff",
       "category": "ecommerce",
