@@ -2,6 +2,26 @@
   "updated": "2026-12-24",
   "projects": [
     {
+      "slug": "tiktok-shop-variant-audit",
+      "category": "ecommerce",
+      "data": [
+        "product_id",
+        "variant_id",
+        "sku",
+        "stock",
+        "status",
+        "issues"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "normalized seller CSV",
+      "url": "https://github.com/Verla-lab/tiktok-shop-variant-audit"
+    },
+    {
       "slug": "walmart-store-stock-check",
       "category": "ecommerce",
       "data": [
