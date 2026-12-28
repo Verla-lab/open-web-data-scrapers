@@ -1,0 +1,7 @@
+variant_id,plan_price,site_price,plan_available,site_available,result
+101,2500,2500,true,true,match
+102,2500,2900,true,true,price_diff
+103,2800,2800,true,false,available_diff
+104,2800,,false,,not_in_snapshot
+105,,3000,,true,unplanned
+106,3000,3000,true,,unknown_available

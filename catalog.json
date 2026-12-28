@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "projects": [
+    {
+      "slug": "shopify-storefront-check",
+      "category": "ecommerce",
+      "data": [
+        "variant_id",
+        "plan_price",
+        "site_price",
+        "plan_available",
+        "site_available",
+        "result"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "launch CSV + saved Shopify Ajax product JSON",
+      "url": "https://github.com/Verla-lab/shopify-storefront-check"
+    },
     {
       "slug": "tiktok-shop-variant-audit",
       "category": "ecommerce",
