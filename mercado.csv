@@ -1,0 +1,6 @@
+item_id,title,pack,currency,price,reference,discount_pct,unit_price,change_pct,status
+MLM1,Filter A,4,MXN,800.00,1000.00,20.00,200.00,-5.88,comparable
+MLM2,Filter B,4,MXN,720.00,900.00,20.00,180.00,0.00,comparable
+MLM3,Filter C,2,MXN,500.00,625.00,20.00,250.00,,pack_changed
+MLM4,Filter D,4,MXN,760.00,,,190.00,,first_seen
+MLM5,Filter E,4,MXN,790.00,,,197.50,-5.95,comparable

@@ -24,6 +24,8 @@ Open `report.csv` and look for `BLUE-01`. Its price drops from $24.90 to $19.90 
 
 | Project | Input | Result |
 | --- | --- | --- |
+| [Mercado Libre prices](https://github.com/Verla-lab/mercado-libre-scraper#readme) | Item IDs · seller API | Compare Mexican product prices, promotional discounts and pack sizes. [Demo CSV](mercado.csv) |
+| [eBay auction calendar](https://github.com/Verla-lab/ebay-scraper#readme) | Keyword · Browse API | Review current bids, Buy It Now offers and UTC closing times. [Demo CSV](auctions.csv) |
 | [Shopify storefront check](https://github.com/Verla-lab/shopify-storefront-check#readme) | Launch plan CSV + saved product JSON | Compare prices and availability by variant ID · [Sample CSV](shopify.csv) |
 | [TikTok Shop variant audit](https://github.com/Verla-lab/tiktok-shop-variant-audit#readme) | Normalized seller CSV | Missing SKUs, shared codes and incomplete stock · [Sample CSV](variants.csv) |
 | [Walmart store stock](https://github.com/Verla-lab/walmart-store-stock-check#readme) | Shopping list + store inventory CSVs | Check which stores can fill the basket and distinguish shortages from missing quantities · [Sample CSV](store-stock.csv) |

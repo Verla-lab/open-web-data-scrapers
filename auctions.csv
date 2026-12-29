@@ -1,0 +1,4 @@
+item_id,title,ends_utc,bids,current_bid_usd,buy_now_usd
+v1|6|0,Camera 6,2026-12-29T13:15:00+00:00,3,95.00,
+v1|1|0,Camera 1,2026-12-29T14:00:00+00:00,7,82.00,129.00
+v1|2|0,Camera 2,2026-12-29T16:30:00+00:00,0,,115.00
