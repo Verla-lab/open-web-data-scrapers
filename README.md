@@ -8,6 +8,11 @@ Find a Python tool by the task you want to complete. Each link opens the project
 
 [Commerce](#commerce) · [Search and local listings](#search-and-local-listings) · [News and communities](#news-and-communities) · [Media and sports](#media-and-sports) · [Testing](#testing)
 
+## Featured reports
+
+- [Compare Google Play ratings by country](https://github.com/Verla-lab/google-play-rating-comparison#readme) — compare matched package IDs and keep missing scores blank. [App ratings CSV](play.csv)
+- [Calculate Transfermarkt club shares](https://github.com/Verla-lab/transfermarkt-ranking-analysis#readme) — include every player tied at the cutoff. [Club shares CSV](ranks.csv)
+
 ## Start with a sample
 
 Compare two inventory files in Python 3.9 or later. The example uses the standard library and fictional seller data.
@@ -38,6 +43,7 @@ Open `report.csv` and look for `BLUE-01`. Its price drops from $24.90 to $19.90 
 | Project | Input | Result |
 | --- | --- | --- |
 | [Google search rank tracker](https://github.com/Verla-lab/google-search-rank-tracker-python#readme) | Two saved result sets | Ranking changes by keyword · [Sample CSV](https://github.com/Verla-lab/google-search-rank-tracker-python/blob/main/sample-output/rankings.csv) |
+| [Google Play country ratings](https://github.com/Verla-lab/google-play-rating-comparison#readme) | Local JSON | Compare Android app ratings by package ID across two markets for ASO research. [Demo CSV](play.csv) |
 | [Yelp business listings](https://github.com/Verla-lab/yelp-business-listings-python#readme) | Saved search page | Business names, categories, ratings and review counts |
 
 ## News and communities
@@ -52,6 +58,7 @@ Open `report.csv` and look for `BLUE-01`. Its price drops from $24.90 to $19.90 
 | Project | Input | Result |
 | --- | --- | --- |
 | [IMDb Top 250](https://github.com/Verla-lab/imdb-top250-csv-python#readme) | Saved chart | Film titles, ranks and available ratings |
+| [Transfermarkt club shares](https://github.com/Verla-lab/transfermarkt-ranking-analysis#readme) | Local JSON | Calculate club shares of listed market value without splitting tied ranks or counting player profiles twice. [Demo CSV](ranks.csv) |
 | [Transfermarkt market values](https://github.com/Verla-lab/transfermarkt-market-values-python#readme) | Fictional player table | Players, clubs, positions and displayed values |
 
 ## Testing

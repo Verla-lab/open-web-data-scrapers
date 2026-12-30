@@ -1,0 +1,5 @@
+package,US_stars,DE_stars,delta,US_min,DE_min,state
+demo.notes,4.7,4.1,-0.60,1000000,1000000,paired
+demo.scan,4.2,4.5,0.30,500000,500000,paired
+demo.studio,4.6,,,10000,,missing_DE
+demo.timer,,4,,,10000,unrated

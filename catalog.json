@@ -1,6 +1,47 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "projects": [
+    {
+      "slug": "google-play-rating-comparison",
+      "category": "search",
+      "data": [
+        "package",
+        "US_stars",
+        "DE_stars",
+        "delta",
+        "US_min",
+        "DE_min",
+        "state"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "Local JSON",
+      "url": "https://github.com/Verla-lab/google-play-rating-comparison"
+    },
+    {
+      "slug": "transfermarkt-ranking-analysis",
+      "category": "sports",
+      "data": [
+        "club_id",
+        "players",
+        "value_eur",
+        "share_pct",
+        "top",
+        "included"
+      ],
+      "login_required": false,
+      "output": [
+        "csv",
+        "json"
+      ],
+      "status": "published",
+      "input": "Local JSON",
+      "url": "https://github.com/Verla-lab/transfermarkt-ranking-analysis"
+    },
     {
       "slug": "mercado-libre-scraper",
       "category": "ecommerce",
